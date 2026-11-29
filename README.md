@@ -20,3 +20,11 @@ Campus help desks often receive high volumes of unstructured student complaints 
 
 > **Note on Priority Assignment:** Ticket priority levels (`URGENT`, `HIGH`, `MEDIUM`, `LOW`) are assigned using deterministic keyword-matching rules rather than a trained ML classifier.
 
+## Repository Structure
+
+```text
+campus-help-desk-ticket-sorter/
+├── README.md
+├── requirements.txt
+└── notebooks/
+    └── Campus_Help_Desk_Ticket_Sorter.ipynb
