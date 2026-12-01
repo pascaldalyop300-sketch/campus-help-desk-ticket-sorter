@@ -18,7 +18,8 @@ Campus help desks often receive high volumes of unstructured student complaints 
 * **Academic Affairs** — Course registration, exam timetables, semester results, GPA/transcripts
 * **Network Support** — Campus Wi-Fi connectivity, slow speeds, unstable internet connections
 
-* 1. George Adebola Elizabeth 24/0105
+###Group members
+1. George Adebola Elizabeth 24/0105
 2. Dalyop Pascal Dalyop 24/0369
 3. Dike kachisieme Terence
        24/0829
